@@ -20,14 +20,23 @@ CI (`.github/workflows/lean_action_ci.yml`) builds every push.
 
 ## Status
 
+All 25 results are proved, with no `sorry`; CI fails if any `sorry` or `admit` appears.
+
 | File | Topic | Proved |
 |---|---|---|
-| `GateLean/Logic.lean` | logic, sets, functions | 0 / 4 |
-| `GateLean/NumberTheory.lean` | induction, divisibility, primes, √2 | 0 / 5 |
-| `GateLean/RealAnalysis.lean` | sequences, limits, continuity | 0 / 5 |
-| `GateLean/LinearAlgebra.lean` | determinants, eigenvalues, kernels | 0 / 4 |
-| `GateLean/Algebra.lean` | groups | 0 / 3 |
-| `GateLean/Discrete.lean` | pigeonhole, counting, graphs | 0 / 4 |
+| `GateLean/Logic.lean` | logic, sets, functions | 4 / 4 |
+| `GateLean/NumberTheory.lean` | induction, divisibility, primes, √2 | 5 / 5 |
+| `GateLean/RealAnalysis.lean` | ε–N limits (uniqueness, sums, link to `Tendsto`), ε–δ continuity | 5 / 5 |
+| `GateLean/LinearAlgebra.lean` | determinants, eigenvalues of idempotents, kernels | 4 / 4 |
+| `GateLean/Algebra.lean` | groups | 3 / 3 |
+| `GateLean/Discrete.lean` | pigeonhole, counting, handshake lemma | 4 / 4 |
+
+## How this was made
+
+The informal statements and their Lean formalisations were chosen from my GATE
+textbook material. This is a learning portfolio: the reference proofs were written with
+AI assistance (Claude), checked by Lean and CI, and I am working through them and
+re-proving them myself. Commits carry a co-author trailer where AI assisted.
 
 ## Author
 

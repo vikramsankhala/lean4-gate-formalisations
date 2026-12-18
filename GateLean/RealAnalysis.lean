@@ -34,7 +34,7 @@ theorem convergesTo_unique {a : ℕ → ℝ} {L M : ℝ}
   have a1 := h₁ (max N₁ N₂) (le_max_left _ _)
   have a2 := h₂ (max N₁ N₂) (le_max_right _ _)
   have tri := abs_sub_le L (a (max N₁ N₂)) M
-  rw [abs_sub_comm L] at tri
+  rw [abs_sub_comm L (a (max N₁ N₂))] at tri
   linarith
 
 /-- Sum of convergent sequences. -/
