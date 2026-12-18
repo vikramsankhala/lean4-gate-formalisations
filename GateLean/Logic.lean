@@ -9,7 +9,8 @@ namespace GateLean.Logic
 
 /-- Contrapositive: `(p → q) → (¬q → ¬p)`. -/
 theorem contrapositive (p q : Prop) (h : p → q) : ¬q → ¬p := by
-  sorry
+  intro hnq hp
+  exact hnq (h hp)
 
 /-- De Morgan for sets: the complement of a union is the intersection of complements. -/
 theorem compl_union_eq {α : Type*} (A B : Set α) : (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ := by
