@@ -13,7 +13,9 @@ informally in a docstring, translated into a precise Lean statement, and proved.
 **Proofs You Can Run: Lean 4 and Mathlib through GATE Mathematics** walks through every theorem here:
 the informal statement and intuition, the formal statement read token by token, the proof idea, the Lean
 proof line by line with the real infoview after each line, the terminal commands to check it, and the
-real output Lean prints when things go right or wrong. Book link: BOOK_LINK
+real output Lean prints when things go right or wrong.
+
+- Student book: https://claude.ai/artifact/7LV1rgYFJAuSAM1VAPGYXq
 
 ## Build
 
