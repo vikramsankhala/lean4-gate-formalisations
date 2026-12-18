@@ -11,6 +11,10 @@ jobs:
       - uses: leanprover/lean-action@v1
       - name: Check that no proof uses sorry
         run: |
-          if grep -rnE '^\s*(sorry|admit)\b|\bsorry$' GateLean; then
+          if grep -rnE '^\s*(sorry|admit)\b|\bsorry$' GateLean Examples/Alternatives.lean; then
             echo "::error::Found sorry/admit"; exit 1
           fi
+      - name: Build the textbook's alternative proofs and the project statements
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake build Examples Projects

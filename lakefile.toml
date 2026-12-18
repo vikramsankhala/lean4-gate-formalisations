@@ -13,3 +13,13 @@ rev = "v4.37.0"
 
 [[lean_lib]]
 name = "GateLean"
+
+# Alternative proofs from the textbook (built in CI with `lake build Examples`).
+[[lean_lib]]
+name = "Examples"
+roots = ["Examples.Alternatives"]
+
+# Ten projects with `sorry` for students (`lake build Projects` gives one warning per sorry).
+[[lean_lib]]
+name = "Projects"
+globs = ["Projects.+"]
