@@ -1,0 +1,5 @@
+import Mathlib
+namespace BreakIt
+theorem contrapositive (p q : Prop) (h : p → q) : ¬q → ¬p := by
+  intro hnq hp
+end BreakIt
